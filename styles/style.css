@@ -1,0 +1,100 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #a8c9c4;
+}
+
+.page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+}
+
+.card {
+  width: 900px;
+  height: 420px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+.card-left {
+  background: #b50000;
+  padding: 32px;
+  color: #fff;
+}
+
+.card-right {
+  background: #ffb73a;
+  display: grid;
+  place-items: center;
+}
+
+.form {
+  display: grid;
+  gap: 18px;
+}
+
+.field {
+  display: grid;
+  gap: 6px;
+}
+
+label {
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+input,
+select,
+textarea {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #fff;
+  padding: 6px 0;
+  color: #fff;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: rgba(255,255,255,0.7);
+}
+
+textarea {
+  resize: none;
+  min-height: 60px;
+}
+
+.fieldset {
+  border: none;
+  display: grid;
+  gap: 8px;
+}
+
+.legend,
+legend {
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.option {
+  display: flex;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.checkbox {
+  display: flex;
+  gap: 8px;
+  font-size: 12px;
+}
+
+.btn {
+  margin-top: 10px;
+  align-self: start;
+  padding: 10px 26px;
+  border-radius: 20px;
+  border: none;
+  background: #2f6f6f;
+  color: #fff;
+  font-weight: bold;
+}
